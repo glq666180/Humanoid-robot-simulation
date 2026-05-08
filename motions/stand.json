@@ -1,0 +1,74 @@
+{
+  "name": "stand",
+  "robot": "Hiwonder TonyPi",
+  "units": "degree",
+  "description": "Neutral standing pose for the simplified 18-DOF MuJoCo TonyPi model.",
+  "joint_order": [
+    "head_yaw",
+    "head_pitch",
+    "left_shoulder_pitch",
+    "left_shoulder_roll",
+    "left_elbow_pitch",
+    "right_shoulder_pitch",
+    "right_shoulder_roll",
+    "right_elbow_pitch",
+    "left_hip_roll",
+    "left_hip_pitch",
+    "left_knee_pitch",
+    "left_ankle_pitch",
+    "left_ankle_roll",
+    "right_hip_roll",
+    "right_hip_pitch",
+    "right_knee_pitch",
+    "right_ankle_pitch",
+    "right_ankle_roll"
+  ],
+  "frames": [
+    {
+      "time": 0.0,
+      "joints": {
+        "head_yaw": 0.0,
+        "head_pitch": 0.0,
+        "left_shoulder_pitch": 0.0,
+        "left_shoulder_roll": -12.0,
+        "left_elbow_pitch": -20.0,
+        "right_shoulder_pitch": 0.0,
+        "right_shoulder_roll": 12.0,
+        "right_elbow_pitch": -20.0,
+        "left_hip_roll": 0.0,
+        "left_hip_pitch": -8.0,
+        "left_knee_pitch": -20.0,
+        "left_ankle_pitch": -10.0,
+        "left_ankle_roll": 0.0,
+        "right_hip_roll": 0.0,
+        "right_hip_pitch": -8.0,
+        "right_knee_pitch": -20.0,
+        "right_ankle_pitch": -10.0,
+        "right_ankle_roll": 0.0
+      }
+    },
+    {
+      "time": 0.8,
+      "joints": {
+        "head_yaw": 0.0,
+        "head_pitch": 0.0,
+        "left_shoulder_pitch": 0.0,
+        "left_shoulder_roll": -12.0,
+        "left_elbow_pitch": -20.0,
+        "right_shoulder_pitch": 0.0,
+        "right_shoulder_roll": 12.0,
+        "right_elbow_pitch": -20.0,
+        "left_hip_roll": 0.0,
+        "left_hip_pitch": -8.0,
+        "left_knee_pitch": -20.0,
+        "left_ankle_pitch": -10.0,
+        "left_ankle_roll": 0.0,
+        "right_hip_roll": 0.0,
+        "right_hip_pitch": -8.0,
+        "right_knee_pitch": -20.0,
+        "right_ankle_pitch": -10.0,
+        "right_ankle_roll": 0.0
+      }
+    }
+  ]
+}

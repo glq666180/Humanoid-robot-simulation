@@ -1,0 +1,84 @@
+<mujoco model="tonypi_leg_only">
+    <compiler angle="degree" coordinate="local"/>
+    <option timestep="0.002" gravity="0 0 -9.81" integrator="implicitfast"/>
+
+    <default>
+        <joint limited="true" damping="0.8" armature="0.012"/>
+        <geom friction="1.0 0.1 0.01" condim="3" rgba="0.75 0.75 0.75 1"/>
+        <position kp="22" kv="3"/>
+    </default>
+
+    <asset>
+        <texture name="grid" type="2d" builtin="checker" width="512" height="512" rgb1="0.30 0.35 0.40" rgb2="0.18 0.20 0.24"/>
+        <material name="grid" texture="grid" texrepeat="6 6" reflectance="0.08"/>
+    </asset>
+
+    <worldbody>
+        <light pos="0 0 2.2"/>
+        <geom name="floor" type="plane" size="3 3 0.1" material="grid" friction="1.0 0.1 0.01"/>
+
+        <body name="torso" pos="0 0 0.28">
+            <joint name="root" type="free"/>
+            <geom name="torso_geom" type="box" size="0.035 0.045 0.055" mass="0.78" rgba="0.83 0.84 0.86 1"/>
+            <site name="imu_site" pos="0 0 0" size="0.008" rgba="0 0.6 1 0.5"/>
+
+            <body name="left_hip_roll_link" pos="0 0.039 -0.058">
+                <inertial pos="0 0 0" mass="0.001" diaginertia="1e-6 1e-6 1e-6"/>
+                <joint name="left_hip_roll" type="hinge" axis="1 0 0" range="-35 35"/>
+                <body name="left_thigh">
+                    <joint name="left_hip_pitch" type="hinge" axis="0 1 0" range="-60 60"/>
+                    <geom name="left_thigh_geom" type="capsule" fromto="0 0 0 0 0 -0.088" size="0.019" mass="0.14" rgba="0.78 0.78 0.80 1"/>
+                    <body name="left_shank" pos="0 0 -0.088">
+                        <joint name="left_knee_pitch" type="hinge" axis="0 -1 0" range="-100 20"/>
+                        <geom name="left_shank_geom" type="capsule" fromto="0 0 0 0 0 -0.086" size="0.017" mass="0.12" rgba="0.72 0.72 0.75 1"/>
+                        <body name="left_foot_pitch_link" pos="0 0 -0.086">
+                            <inertial pos="0 0 0" mass="0.001" diaginertia="1e-6 1e-6 1e-6"/>
+                            <joint name="left_ankle_pitch" type="hinge" axis="0 1 0" range="-45 45"/>
+                            <body name="left_foot">
+                                <joint name="left_ankle_roll" type="hinge" axis="1 0 0" range="-30 30"/>
+                                <geom name="left_foot_geom" type="box" pos="0.018 0 -0.012" size="0.0565 0.025 0.012" mass="0.09" rgba="0.12 0.12 0.12 1" friction="1.0 0.1 0.01" condim="3"/>
+                                <site name="left_foot_site" pos="0.018 0 -0.012" size="0.006" rgba="0.1 1 0.1 0.7"/>
+                            </body>
+                        </body>
+                    </body>
+                </body>
+            </body>
+
+            <body name="right_hip_roll_link" pos="0 -0.039 -0.058">
+                <inertial pos="0 0 0" mass="0.001" diaginertia="1e-6 1e-6 1e-6"/>
+                <joint name="right_hip_roll" type="hinge" axis="1 0 0" range="-35 35"/>
+                <body name="right_thigh">
+                    <joint name="right_hip_pitch" type="hinge" axis="0 1 0" range="-60 60"/>
+                    <geom name="right_thigh_geom" type="capsule" fromto="0 0 0 0 0 -0.088" size="0.019" mass="0.14" rgba="0.78 0.78 0.80 1"/>
+                    <body name="right_shank" pos="0 0 -0.088">
+                        <joint name="right_knee_pitch" type="hinge" axis="0 -1 0" range="-100 20"/>
+                        <geom name="right_shank_geom" type="capsule" fromto="0 0 0 0 0 -0.086" size="0.017" mass="0.12" rgba="0.72 0.72 0.75 1"/>
+                        <body name="right_foot_pitch_link" pos="0 0 -0.086">
+                            <inertial pos="0 0 0" mass="0.001" diaginertia="1e-6 1e-6 1e-6"/>
+                            <joint name="right_ankle_pitch" type="hinge" axis="0 1 0" range="-45 45"/>
+                            <body name="right_foot">
+                                <joint name="right_ankle_roll" type="hinge" axis="1 0 0" range="-30 30"/>
+                                <geom name="right_foot_geom" type="box" pos="0.018 0 -0.012" size="0.0565 0.025 0.012" mass="0.09" rgba="0.12 0.12 0.12 1" friction="1.0 0.1 0.01" condim="3"/>
+                                <site name="right_foot_site" pos="0.018 0 -0.012" size="0.006" rgba="0.1 1 0.1 0.7"/>
+                            </body>
+                        </body>
+                    </body>
+                </body>
+            </body>
+        </body>
+    </worldbody>
+
+    <actuator>
+        <position name="left_hip_roll_servo" joint="left_hip_roll" kp="22" kv="3" ctrlrange="-30 30"/>
+        <position name="left_hip_pitch_servo" joint="left_hip_pitch" kp="28" kv="4" ctrlrange="-55 55"/>
+        <position name="left_knee_pitch_servo" joint="left_knee_pitch" kp="30" kv="4" ctrlrange="-95 15"/>
+        <position name="left_ankle_pitch_servo" joint="left_ankle_pitch" kp="26" kv="4" ctrlrange="-40 40"/>
+        <position name="left_ankle_roll_servo" joint="left_ankle_roll" kp="22" kv="3" ctrlrange="-25 25"/>
+
+        <position name="right_hip_roll_servo" joint="right_hip_roll" kp="22" kv="3" ctrlrange="-30 30"/>
+        <position name="right_hip_pitch_servo" joint="right_hip_pitch" kp="28" kv="4" ctrlrange="-55 55"/>
+        <position name="right_knee_pitch_servo" joint="right_knee_pitch" kp="30" kv="4" ctrlrange="-95 15"/>
+        <position name="right_ankle_pitch_servo" joint="right_ankle_pitch" kp="26" kv="4" ctrlrange="-40 40"/>
+        <position name="right_ankle_roll_servo" joint="right_ankle_roll" kp="22" kv="3" ctrlrange="-25 25"/>
+    </actuator>
+</mujoco>

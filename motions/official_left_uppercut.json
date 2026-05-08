@@ -1,0 +1,151 @@
+{
+  "name": "left_uppercut",
+  "robot": "Hiwonder TonyPi",
+  "units": "degree",
+  "description": "Imported from official TonyPi ActionGroup left_uppercut.d6a",
+  "source_action_group": "D:\\TonyPi_MuJoCo\\TonyPi\\ActionGroups\\left_uppercut.d6a",
+  "mujoco_scale_hint": 1.0,
+  "conversion_assumption": {
+    "reference_pose": "official stand.d6a + MuJoCo STAND_POSE_DEG",
+    "servo_range_deg": 240.0,
+    "servo_value_span": 1000.0,
+    "units_per_degree": 4.166666666666667
+  },
+  "joint_order": [
+    "head_yaw",
+    "head_pitch",
+    "left_shoulder_pitch",
+    "left_shoulder_roll",
+    "left_elbow_pitch",
+    "right_shoulder_pitch",
+    "right_shoulder_roll",
+    "right_elbow_pitch",
+    "left_hip_roll",
+    "left_hip_pitch",
+    "left_knee_pitch",
+    "left_ankle_pitch",
+    "left_ankle_roll",
+    "right_hip_roll",
+    "right_hip_pitch",
+    "right_knee_pitch",
+    "right_ankle_pitch",
+    "right_ankle_roll"
+  ],
+  "frames": [
+    {
+      "time": 0.0,
+      "joints": {
+        "head_yaw": 0.0,
+        "head_pitch": -0.24,
+        "left_shoulder_pitch": 0.0,
+        "left_shoulder_roll": -12.0,
+        "left_elbow_pitch": -20.0,
+        "right_shoulder_pitch": 0.0,
+        "right_shoulder_roll": 12.0,
+        "right_elbow_pitch": -20.0,
+        "left_hip_roll": 0.0,
+        "left_hip_pitch": 6.32,
+        "left_knee_pitch": -20.0,
+        "left_ankle_pitch": 11.2,
+        "left_ankle_roll": 0.0,
+        "right_hip_roll": 0.0,
+        "right_hip_pitch": 6.56,
+        "right_knee_pitch": -20.0,
+        "right_ankle_pitch": 11.2,
+        "right_ankle_roll": 0.0
+      }
+    },
+    {
+      "time": 0.1,
+      "joints": {
+        "head_yaw": 87.12,
+        "head_pitch": -0.24,
+        "left_shoulder_pitch": -48.0,
+        "left_shoulder_roll": -12.0,
+        "left_elbow_pitch": -20.0,
+        "right_shoulder_pitch": 34.08,
+        "right_shoulder_roll": 12.0,
+        "right_elbow_pitch": -20.0,
+        "left_hip_roll": 0.0,
+        "left_hip_pitch": 6.32,
+        "left_knee_pitch": -20.0,
+        "left_ankle_pitch": 11.2,
+        "left_ankle_roll": 0.0,
+        "right_hip_roll": 0.0,
+        "right_hip_pitch": 6.56,
+        "right_knee_pitch": -20.0,
+        "right_ankle_pitch": 11.2,
+        "right_ankle_roll": 0.0
+      }
+    },
+    {
+      "time": 0.2,
+      "joints": {
+        "head_yaw": 104.64,
+        "head_pitch": -0.24,
+        "left_shoulder_pitch": -61.44,
+        "left_shoulder_roll": -12.0,
+        "left_elbow_pitch": -20.0,
+        "right_shoulder_pitch": -18.0,
+        "right_shoulder_roll": 12.48,
+        "right_elbow_pitch": -20.0,
+        "left_hip_roll": 6.72,
+        "left_hip_pitch": 6.32,
+        "left_knee_pitch": -20.0,
+        "left_ankle_pitch": 11.2,
+        "left_ankle_roll": 18.24,
+        "right_hip_roll": 12.72,
+        "right_hip_pitch": 17.84,
+        "right_knee_pitch": 19.36,
+        "right_ankle_pitch": -12.8,
+        "right_ankle_roll": 5.04
+      }
+    },
+    {
+      "time": 0.4,
+      "joints": {
+        "head_yaw": 104.64,
+        "head_pitch": -0.24,
+        "left_shoulder_pitch": -61.44,
+        "left_shoulder_roll": -12.0,
+        "left_elbow_pitch": -20.0,
+        "right_shoulder_pitch": -18.0,
+        "right_shoulder_roll": 12.48,
+        "right_elbow_pitch": -20.0,
+        "left_hip_roll": 6.72,
+        "left_hip_pitch": 6.32,
+        "left_knee_pitch": -20.0,
+        "left_ankle_pitch": 11.2,
+        "left_ankle_roll": 18.24,
+        "right_hip_roll": 12.72,
+        "right_hip_pitch": 17.84,
+        "right_knee_pitch": 19.36,
+        "right_ankle_pitch": -12.8,
+        "right_ankle_roll": 5.04
+      }
+    },
+    {
+      "time": 0.8,
+      "joints": {
+        "head_yaw": 0.0,
+        "head_pitch": -0.24,
+        "left_shoulder_pitch": 0.0,
+        "left_shoulder_roll": -12.0,
+        "left_elbow_pitch": -20.0,
+        "right_shoulder_pitch": 0.0,
+        "right_shoulder_roll": 12.0,
+        "right_elbow_pitch": -20.0,
+        "left_hip_roll": 0.0,
+        "left_hip_pitch": 6.32,
+        "left_knee_pitch": -20.0,
+        "left_ankle_pitch": 11.2,
+        "left_ankle_roll": 0.0,
+        "right_hip_roll": 0.0,
+        "right_hip_pitch": 6.56,
+        "right_knee_pitch": -20.0,
+        "right_ankle_pitch": 11.2,
+        "right_ankle_roll": 0.0
+      }
+    }
+  ]
+}
